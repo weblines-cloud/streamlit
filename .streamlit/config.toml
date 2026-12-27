@@ -1,0 +1,11 @@
+[server]
+# The platform reaches the app from outside the container.
+address = "0.0.0.0"
+headless = true
+# Code changes come with a redeploy; no need to watch files.
+fileWatcherType = "none"
+# Upload limit in MB.
+maxUploadSize = 50
+
+[browser]
+gatherUsageStats = false
